@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_product_prices",
+  "info": {
+    "displayName": "Price",
+    "description": "Pricing details for a product."
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "options": {},
+  "attributes": {
+    "current": {
+      "type": "decimal",
+      "required": true
+    },
+    "original": {
+      "type": "decimal"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "discount_percentage": {
+      "type": "float"
+    }
+  }
+}

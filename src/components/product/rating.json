@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_ratings",
+  "info": {
+    "displayName": "Rating",
+    "description": "Aggregated rating information."
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "float",
+      "default": 0
+    },
+    "count": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

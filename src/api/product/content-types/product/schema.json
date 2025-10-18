@@ -1,0 +1,76 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": "Storefront product including pricing, media, and variant details."
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "brand": {
+      "type": "string"
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "products"
+    },
+    "price": {
+      "type": "component",
+      "repeatable": false,
+      "component": "product.price",
+      "required": true
+    },
+    "rating": {
+      "type": "component",
+      "repeatable": false,
+      "component": "product.rating"
+    },
+    "media": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "variants": {
+      "type": "component",
+      "repeatable": false,
+      "component": "product.variants"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "specs": {
+      "type": "json"
+    },
+    "shipping": {
+      "type": "text"
+    },
+    "related": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product.product",
+      "inversedBy": "related"
+    }
+  }
+}

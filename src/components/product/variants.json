@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_product_variants",
+  "info": {
+    "displayName": "Variants",
+    "description": "Variant options such as colors, sizes, and stock matrix."
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "options": {},
+  "attributes": {
+    "color": {
+      "type": "json",
+      "required": false
+    },
+    "size": {
+      "type": "json",
+      "required": false
+    },
+    "stockMatrix": {
+      "type": "component",
+      "repeatable": true,
+      "component": "product.stock-matrix"
+    }
+  }
+}

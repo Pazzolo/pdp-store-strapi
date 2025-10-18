@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_product_stock_matrices",
+  "info": {
+    "displayName": "Stock Matrix",
+    "description": "Stock availability for a specific color and size combination."
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "options": {},
+  "attributes": {
+    "color": {
+      "type": "string",
+      "required": true
+    },
+    "size": {
+      "type": "string",
+      "required": true
+    },
+    "stock": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}
